@@ -40,11 +40,11 @@ This project implements an **end-to-end image captioning system** using a **Tran
 
 ### Key Features
 
-- ✅ **Transformer architecture** — no RNNs, pure attention-based
-- ✅ **Pretrained CNN** — InceptionV3 for robust visual features
-- ✅ **Image augmentation** — random flip, rotation, contrast
-- ✅ **Custom training loop** — with loss and accuracy tracking
-- ✅ **Inference pipeline** — generate captions for any image
+- **Transformer architecture** — no RNNs, pure attention-based
+- **Pretrained CNN** — InceptionV3 for robust visual features
+- **Image augmentation** — random flip, rotation, contrast
+- **Custom training loop** — with loss and accuracy tracking
+- **Inference pipeline** — generate captions for any image
 
 ---
 
